@@ -1,0 +1,28 @@
+n 2 N 14 peak length 8 band 79 86 ratio 0.8000000000
+R 15 witness 12
+n 3 N 21 peak length 12 band 130 137 ratio 0.9677419355
+R 93 witness 90
+n 4 N 28 peak length 16 band 189 196 ratio 0.9714285714
+R 665 witness 646
+n 5 N 35 peak length 21 band 240 247 ratio 0.9867312553
+R 4748 witness 4685
+n 6 N 42 peak length 25 band 291 298 ratio 0.9927418888
+R 34582 witness 34331
+n 7 N 49 peak length 29 band 342 349 ratio 0.9998622557
+R 254094 witness 254059
+n 8 N 56 peak length 33 band 393 400 ratio 1.0078267585
+R 1878811 witness 1893516
+n 9 N 63 peak length 38 band 444 451 ratio 1.0113601443
+R 14035209 witness 14194651
+n 10 N 70 peak length 42 band 492 499 ratio 1.0148241917
+R 105356301 witness 106918123
+n 15 N 105 peak length 63 band 747 754 ratio 1.0333435155
+R 2631824688482 witness 2719578975707
+n 20 N 140 peak length 85 band 1002 1009 ratio 1.0428587754
+R 69400455352384613 witness 72374873882039328
+n 30 N 210 peak length 127 band 1512 1519 ratio 1.0540330388
+n 40 N 280 peak length 170 band 2021 2028 ratio 1.0594140803
+n 60 N 420 peak length 256 band 3043 3050 ratio 1.0661736648
+n 100 N 700 peak length 427 band 5084 5091 ratio 1.0718709864
+n 200 N 1400 peak length 854 band 10189 10196 ratio 1.0763385550
+n 400 N 2800 peak length 1709 band 20400 20407 ratio 1.0787503281

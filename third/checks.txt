@@ -1,0 +1,5 @@
+scaled covariance 1872 -114 48 squared ratio 2496/2135
+length, first run, count [(31, 8, 392848), (33, 7, 733566), (35, 6, 524206), (38, 5, 191459), (40, 4, 44435), (42, 3, 6497), (45, 2, 483), (47, 1, 22)]
+two histograms for 91 different hosts agree
+check_runs 3279 ternary hosts OK
+check_layers 1092 ternary hosts OK
