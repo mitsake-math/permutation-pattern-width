@@ -1,0 +1,14 @@
+g = 0 main profiles and 64 nonconstant input tests passed
+local totals 5320 2185 170900
+40 sparse-gap identities passed
+lengths 4936 6193 ranks 1258 peaks [579, 619] valley 600
+valley ratio (parts per million, rounded down) 925641
+five reversed evaluations passed
+Full independent profile passed
+g = 1 main profiles and 64 nonconstant input tests passed
+local totals 4380 1670 146600
+40 sparse-gap identities passed
+lengths 4935 6192 ranks 1258 peaks [579, 619] valley 600
+valley ratio (parts per million, rounded down) 924239
+five reversed evaluations passed
+Full independent profile passed

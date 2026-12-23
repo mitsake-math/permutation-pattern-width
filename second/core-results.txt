@@ -1,0 +1,12 @@
+even 3 19 parity 0 q 12
+total 5595 69877 ideal 1745 22042
+gain 459 normalized by core size 459/4194304
+11 max ideal weight 11069 full weight 11069 gain over best constant 0
+12 max ideal weight 459 full weight -121 gain over best constant 459
+13 max ideal weight 0 full weight -11311 gain over best constant 0
+odd 6 18 parity 1 q 14
+total 22932 320873 ideal 7252 102193
+gain 1330 normalized by core size 665/8388608
+13 max ideal weight 45514 full weight 45514 gain over best constant 0
+14 max ideal weight 1330 full weight -350 gain over best constant 1330
+15 max ideal weight 0 full weight -46214 gain over best constant 0

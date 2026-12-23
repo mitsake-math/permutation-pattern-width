@@ -1,0 +1,3 @@
+g = 0 36 multi-gap profiles and 12 switch witnesses passed
+g = 1 36 multi-gap profiles and 12 switch witnesses passed
+All six opposite-sign balance checks passed.
